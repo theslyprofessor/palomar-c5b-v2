@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 proof of Erdos #757 Sidon density lower bound C_5b >= 29/53"
+  description: >-
+    Lean 4.36.0 + Mathlib formalization certifying the structural charging weights, Diophantine closure, and Q8 cubic-graph exclusion for the Erdos #757 Sidon density lower bound C_5b >= 29/53 inside (4,5)-sets.
+  authors:
+    - "Nakul Tiruviluamala"
+  license: "MIT"
+  responsible_maintainers:
+    - "Nakul Tiruviluamala"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["11B75", "05D10"]
+
+sources:
+  - title: "Lean 4 proof of Erdos #757 Sidon density lower bound C_5b >= 29/53 Certificate"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_5b_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_5b_v2"
+    relationship: "formalizes"
+    author_endorsement: "authored"
+    note: "Exact rational/combinatorial certificate formalized in this repository."
+  - title: "Optimization Problems: Constant 5b"
+    contributors:
+      - name: "Terence Tao"
+        role: "maintainer"
+      - name: "Damek Davis"
+        role: "maintainer"
+      - name: "Paata Ivanisvili"
+        role: "maintainer"
+    id: "https://teorth.github.io/optimizationproblems/constants/5b.html"
+    type: "other"
+    location: "https://github.com/teorth/optimizationproblems/blob/main/constants/5b.md"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Problem definition and public ledger of bounds for constant 5b."
+
+status:
+  scope: >-
+    Proves PalomarBase.C_5b_v2.c5b_v2_master_certificate in Solution.lean without importing Challenge.lean, using only
+    [propext, Classical.choice, Quot.sound] and zero sorry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "PalomarBase.C_5b_v2.c5b_v2_master_certificate"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+review:
+  status: "unreviewed"
+  notes: "Not independently peer-reviewed."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "Prepared with AI assistance under Nakul Tiruviluamala's direction, review, and verification."
